@@ -1,16 +1,30 @@
 {
-  "id": "coolcode-tool-template",
-  "title": "CoolCode Tool Starter",
-  "description": "A browser-only example that trims lines and removes exact duplicates.",
-  "category": "security",
-  "tags": ["text", "lines", "duplicates"],
-  "icon": "scan-search",
-  "url": "/coolcode-tool-template/",
-  "source": "https://github.com/jsdyer/coolcode-tool-template",
+  "id": "workplacesafety",
+  "title": "Workplace Safety",
+  "description": "Compare Ontario workplace inspection and order records by industry, postal area and season. Explore the history of WorkSafeBC penalties separately.",
+  "category": "explorers",
+  "tags": [
+    "Ontario",
+    "British Columbia",
+    "WorkSafeBC",
+    "occupational health",
+    "inspections",
+    "investigations",
+    "orders",
+    "employer penalties",
+    "construction",
+    "manufacturing",
+    "postal regions",
+    "NAICS",
+    "labour"
+  ],
+  "icon": "file-check-2",
+  "url": "/workplacesafety/",
+  "source": "https://github.com/jsdyer/workplacesafety",
   "hosting": "project",
   "access": "browser",
   "data_info": {
-    "mode": "local",
-    "detail": "The browser reads the text you paste and compares its lines."
+    "mode": "snapshot",
+    "detail": "Ontario publishes field visits from closed cases. WorkSafeBC reports annual enforcement totals and revises penalties after reviews."
   }
 }
